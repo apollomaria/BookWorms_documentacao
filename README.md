@@ -1,11 +1,12 @@
 # BookWorms_documentacao
 
 Artefatos:
-- Glossário do Negócio; 
-- Mockups das Interfaces; 
-- Casos de Uso e Classes; 
-- Especificações dos Casos de Uso; 
-- Diagramas de Sequência; 
-- DER (Diagrama Entidade-Relacionamento); 
-- Critérios de Aceitação e Testes; 
-- Documentação da API REST.
+
+- Mapas de Usuários;
+- Regras de Negócio;
+- Requisitos Funcionais;
+- Requisitos Não Funcionais;
+- Documento de Casos de Uso;
+- Guia para Casos de Uso;
+- Diagramas de Casos de Uso;
+- Diagramas de Sequência.
